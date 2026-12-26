@@ -69,10 +69,10 @@ const BANKS = [
         'name' => '臺灣銀行',
         'cbc_names' => ['臺灣銀行', '台灣銀行'],
         'json_file' => 'Taiwan.json',
-        // 臺銀官網有機器人驗證（Challenge Validation），程式抓不到，
-        // 改用央行牌告利率開放資料（與華南/土地/彰化/合庫相同來源）
-        'url' => CBC_BOARD_CSV,
-        'source' => 'cbc_board_rate',
+        // 先抓臺銀官網（最新）；官網有機器人驗證，某些環境（如 GitHub Actions）
+        // 抓不到時，自動改抓央行牌告利率開放資料（可能稍舊）
+        'url' => TAIWANBANK_URL,
+        'source' => 'taiwanbank_official',
         'cbc_code' => '0040000',
     ],
     'huanan' => [
@@ -353,9 +353,19 @@ function fetchCurrentRecord(array $bank): array
     if ($bank['source'] === 'cbc_board_rate') {
         return fetchCbcBoardCurrent($bank);
     }
-    return $bank['source'] === 'taiwanbank_official'
-        ? fetchTaiwanBankCurrent($bank)
-        : fetchFirstBankCurrent($bank);
+    if ($bank['source'] === 'taiwanbank_official') {
+        try {
+            return fetchTaiwanBankCurrent($bank);
+        } catch (Throwable $e) {
+            // 臺銀官網抓不到（如機器人驗證）時，改抓央行牌告資料
+            fwrite(STDERR, "臺灣銀行官網抓取失敗（{$e->getMessage()}），改用央行牌告資料。\n");
+            $fallback = $bank;
+            $fallback['url'] = CBC_BOARD_CSV;
+            $fallback['source'] = 'cbc_board_rate';
+            return fetchCbcBoardCurrent($fallback);
+        }
+    }
+    return fetchFirstBankCurrent($bank);
 }
 
 function fetchFirstBankCurrent(array $bank): array
