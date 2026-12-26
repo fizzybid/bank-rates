@@ -1,0 +1,2811 @@
+{
+    "meta": {
+        "bank": "華南商業銀行",
+        "currency": "TWD",
+        "description": "新台幣一般存款牌告年利率（%），定期存款 1/3/6/9 個月與 1/2/3 年、定期儲蓄存款 1/2/3 年，含固定與機動；不含大額存款與優利專案。",
+        "sources": {
+            "history": "https://www.cbc.gov.tw/public/data/OpenData/A13Rate.csv（中央銀行五大銀行存放款利率歷史月資料，月資料）",
+            "current": "https://www.cbc.gov.tw/public/data/OpenData/Rate.csv（中央銀行各金融機構牌告利率）"
+        },
+        "created_at": "2026-12-25 23:56:09",
+        "updated_at": "2026-12-25 23:56:09",
+        "last_checked_at": "2026-12-25 23:56:09"
+    },
+    "records": [
+        {
+            "date": "2001-01",
+            "type": "monthly_history",
+            "source": "cbc_open_data_10359",
+            "time_deposit": {
+                "1m": {
+                    "fixed": 4.3,
+                    "floating": 4.3
+                },
+                "3m": {
+                    "fixed": 4.6,
+                    "floating": 4.6
+                },
+                "6m": {
+                    "fixed": 4.6,
+                    "floating": 4.55
+                },
+                "9m": {
+                    "fixed": 4.8,
+                    "floating": 4.7
+                },
+                "1y": {
+                    "fixed": 5.0,
+                    "floating": 4.95
+                },
+                "2y": {
+                    "fixed": 5.05,
+                    "floating": 5.0
+                },
+                "3y": {
+                    "fixed": 5.1,
+                    "floating": 5.05
+                }
+            },
+            "time_savings_deposit": {
+                "1y": {
+                    "fixed": 5.05,
+                    "floating": 5.0
+                },
+                "2y": {
+                    "fixed": 5.1,
+                    "floating": 5.05
+                },
+                "3y": {
+                    "fixed": 5.15,
+                    "floating": 5.1
+                }
+            }
+        },
+        {
+            "date": "2001-02",
+            "type": "monthly_history",
+            "source": "cbc_open_data_10359",
+            "time_deposit": {
+                "1m": {
+                    "fixed": 4.3,
+                    "floating": 4.3
+                },
+                "3m": {
+                    "fixed": 4.5,
+                    "floating": 4.5
+                },
+                "6m": {
+                    "fixed": 4.55,
+                    "floating": 4.6
+                },
+                "9m": {
+                    "fixed": 4.7,
+                    "floating": 4.8
+                },
+                "1y": {
+                    "fixed": 4.8,
+                    "floating": 4.85
+                },
+                "2y": {
+                    "fixed": null,
+                    "floating": 4.95
+                },
+                "3y": {
+                    "fixed": null,
+                    "floating": 5.0
+                }
+            },
+            "time_savings_deposit": {
+                "1y": {
+                    "fixed": 4.85,
+                    "floating": 4.9
+                },
+                "2y": {
+                    "fixed": 4.95,
+                    "floating": 5.0
+                },
+                "3y": {
+                    "fixed": 5.0,
+                    "floating": 5.05
+                }
+            }
+        },
+        {
+            "date": "2001-03",
+            "type": "monthly_history",
+            "source": "cbc_open_data_10359",
+            "time_deposit": {
+                "1m": {
+                    "fixed": 4.2,
+                    "floating": 4.2
+                },
+                "3m": {
+                    "fixed": 4.3,
+                    "floating": 4.35
+                },
+                "6m": {
+                    "fixed": 4.4,
+                    "floating": 4.5
+                },
+                "9m": {
+                    "fixed": 4.6,
+                    "floating": 4.75
+                },
+                "1y": {
+                    "fixed": 4.65,
+                    "floating": 4.75
+                },
+                "2y": {
+                    "fixed": null,
+                    "floating": 4.8
+                },
+                "3y": {
+                    "fixed": null,
+                    "floating": 4.85
+                }
+            },
+            "time_savings_deposit": {
+                "1y": {
+                    "fixed": 4.7,
+                    "floating": 4.8
+                },
+                "2y": {
+                    "fixed": 4.7,
+                    "floating": 4.85
+                },
+                "3y": {
+                    "fixed": 4.7,
+                    "floating": 4.9
+                }
+            }
+        },
+        {
+            "date": "2001-04",
+            "type": "monthly_history",
+            "source": "cbc_open_data_10359",
+            "time_deposit": {
+                "1m": {
+                    "fixed": 3.9,
+                    "floating": 3.95
+                },
+                "3m": {
+                    "fixed": 3.9,
+                    "floating": 4.0
+                },
+                "6m": {
+                    "fixed": 4.05,
+                    "floating": 4.15
+                },
+                "9m": {
+                    "fixed": 4.15,
+                    "floating": 4.25
+                },
+                "1y": {
+                    "fixed": 4.28,
+                    "floating": 4.4
+                },
+                "2y": {
+                    "fixed": null,
+                    "floating": 4.45
+                },
+                "3y": {
+                    "fixed": null,
+                    "floating": 4.5
+                }
+            },
+            "time_savings_deposit": {
+                "1y": {
+                    "fixed": 4.33,
+                    "floating": 4.45
+                },
+                "2y": {
+                    "fixed": 4.33,
+                    "floating": 4.5
+                },
+                "3y": {
+                    "fixed": 4.33,
+                    "floating": 4.55
+                }
+            }
+        },
+        {
+            "date": "2001-05",
+            "type": "monthly_history",
+            "source": "cbc_open_data_10359",
+            "time_deposit": {
+                "1m": {
+                    "fixed": 3.7,
+                    "floating": 3.75
+                },
+                "3m": {
+                    "fixed": 3.75,
+                    "floating": 3.85
+                },
+                "6m": {
+                    "fixed": 3.9,
+                    "floating": 4.0
+                },
+                "9m": {
+                    "fixed": 3.95,
+                    "floating": 4.1
+                },
+                "1y": {
+                    "fixed": 4.05,
+                    "floating": 4.2
+                },
+                "2y": {
+                    "fixed": null,
+                    "floating": 4.25
+                },
+                "3y": {
+                    "fixed": null,
+                    "floating": 4.25
+                }
+            },
+            "time_savings_deposit": {
+                "1y": {
+                    "fixed": 4.1,
+                    "floating": 4.3
+                },
+                "2y": {
+                    "fixed": 4.15,
+                    "floating": 4.3
+                },
+                "3y": {
+                    "fixed": 4.15,
+                    "floating": 4.3
+                }
+            }
+        },
+        {
+            "date": "2001-07",
+            "type": "monthly_history",
+            "source": "cbc_open_data_10359",
+            "time_deposit": {
+                "1m": {
+                    "fixed": 3.5,
+                    "floating": 3.55
+                },
+                "3m": {
+                    "fixed": 3.55,
+                    "floating": 3.65
+                },
+                "6m": {
+                    "fixed": 3.7,
+                    "floating": 3.8
+                },
+                "9m": {
+                    "fixed": 3.75,
+                    "floating": 3.9
+                },
+                "1y": {
+                    "fixed": 3.85,
+                    "floating": 4.0
+                },
+                "2y": {
+                    "fixed": null,
+                    "floating": 4.05
+                },
+                "3y": {
+                    "fixed": null,
+                    "floating": 4.05
+                }
+            },
+            "time_savings_deposit": {
+                "1y": {
+                    "fixed": 3.95,
+                    "floating": 4.15
+                },
+                "2y": {
+                    "fixed": 3.95,
+                    "floating": 4.15
+                },
+                "3y": {
+                    "fixed": 3.95,
+                    "floating": 4.15
+                }
+            }
+        },
+        {
+            "date": "2001-08",
+            "type": "monthly_history",
+            "source": "cbc_open_data_10359",
+            "time_deposit": {
+                "1m": {
+                    "fixed": 3.25,
+                    "floating": 3.3
+                },
+                "3m": {
+                    "fixed": 3.3,
+                    "floating": 3.4
+                },
+                "6m": {
+                    "fixed": 3.45,
+                    "floating": 3.55
+                },
+                "9m": {
+                    "fixed": 3.5,
+                    "floating": 3.65
+                },
+                "1y": {
+                    "fixed": 3.6,
+                    "floating": 3.75
+                },
+                "2y": {
+                    "fixed": null,
+                    "floating": 3.8
+                },
+                "3y": {
+                    "fixed": null,
+                    "floating": 3.8
+                }
+            },
+            "time_savings_deposit": {
+                "1y": {
+                    "fixed": 3.7,
+                    "floating": 3.95
+                },
+                "2y": {
+                    "fixed": 3.7,
+                    "floating": 3.95
+                },
+                "3y": {
+                    "fixed": 3.7,
+                    "floating": 3.95
+                }
+            }
+        },
+        {
+            "date": "2001-09",
+            "type": "monthly_history",
+            "source": "cbc_open_data_10359",
+            "time_deposit": {
+                "1m": {
+                    "fixed": 2.9,
+                    "floating": 2.9
+                },
+                "3m": {
+                    "fixed": 2.95,
+                    "floating": 3.0
+                },
+                "6m": {
+                    "fixed": 3.0,
+                    "floating": 3.05
+                },
+                "9m": {
+                    "fixed": 3.05,
+                    "floating": 3.15
+                },
+                "1y": {
+                    "fixed": 3.1,
+                    "floating": 3.25
+                },
+                "2y": {
+                    "fixed": null,
+                    "floating": 3.3
+                },
+                "3y": {
+                    "fixed": null,
+                    "floating": 3.3
+                }
+            },
+            "time_savings_deposit": {
+                "1y": {
+                    "fixed": 3.2,
+                    "floating": 3.45
+                },
+                "2y": {
+                    "fixed": 3.2,
+                    "floating": 3.45
+                },
+                "3y": {
+                    "fixed": 3.2,
+                    "floating": 3.45
+                }
+            }
+        },
+        {
+            "date": "2001-10",
+            "type": "monthly_history",
+            "source": "cbc_open_data_10359",
+            "time_deposit": {
+                "1m": {
+                    "fixed": 2.55,
+                    "floating": 2.6
+                },
+                "3m": {
+                    "fixed": 2.6,
+                    "floating": 2.65
+                },
+                "6m": {
+                    "fixed": 2.65,
+                    "floating": 2.7
+                },
+                "9m": {
+                    "fixed": 2.7,
+                    "floating": 2.8
+                },
+                "1y": {
+                    "fixed": 2.8,
+                    "floating": 2.95
+                },
+                "2y": {
+                    "fixed": null,
+                    "floating": 3.0
+                },
+                "3y": {
+                    "fixed": null,
+                    "floating": 3.0
+                }
+            },
+            "time_savings_deposit": {
+                "1y": {
+                    "fixed": 2.85,
+                    "floating": 3.2
+                },
+                "2y": {
+                    "fixed": 2.85,
+                    "floating": 3.2
+                },
+                "3y": {
+                    "fixed": 2.85,
+                    "floating": 3.2
+                }
+            }
+        },
+        {
+            "date": "2001-11",
+            "type": "monthly_history",
+            "source": "cbc_open_data_10359",
+            "time_deposit": {
+                "1m": {
+                    "fixed": 2.15,
+                    "floating": 2.3
+                },
+                "3m": {
+                    "fixed": 2.2,
+                    "floating": 2.35
+                },
+                "6m": {
+                    "fixed": 2.3,
+                    "floating": 2.45
+                },
+                "9m": {
+                    "fixed": 2.35,
+                    "floating": 2.5
+                },
+                "1y": {
+                    "fixed": 2.4,
+                    "floating": 2.65
+                },
+                "2y": {
+                    "fixed": null,
+                    "floating": 2.7
+                },
+                "3y": {
+                    "fixed": null,
+                    "floating": 2.7
+                }
+            },
+            "time_savings_deposit": {
+                "1y": {
+                    "fixed": 2.45,
+                    "floating": 2.85
+                },
+                "2y": {
+                    "fixed": 2.45,
+                    "floating": 2.85
+                },
+                "3y": {
+                    "fixed": 2.45,
+                    "floating": 2.85
+                }
+            }
+        },
+        {
+            "date": "2002-01",
+            "type": "monthly_history",
+            "source": "cbc_open_data_10359",
+            "time_deposit": {
+                "1m": {
+                    "fixed": 2.0,
+                    "floating": 2.175
+                },
+                "3m": {
+                    "fixed": 2.05,
+                    "floating": 2.225
+                },
+                "6m": {
+                    "fixed": 2.15,
+                    "floating": 2.25
+                },
+                "9m": {
+                    "fixed": 2.25,
+                    "floating": 2.3
+                },
+                "1y": {
+                    "fixed": 2.3,
+                    "floating": 2.45
+                },
+                "2y": {
+                    "fixed": null,
+                    "floating": 2.45
+                },
+                "3y": {
+                    "fixed": null,
+                    "floating": 2.45
+                }
+            },
+            "time_savings_deposit": {
+                "1y": {
+                    "fixed": 2.35,
+                    "floating": 2.725
+                },
+                "2y": {
+                    "fixed": 2.35,
+                    "floating": 2.725
+                },
+                "3y": {
+                    "fixed": 2.35,
+                    "floating": 2.725
+                }
+            }
+        },
+        {
+            "date": "2002-04",
+            "type": "monthly_history",
+            "source": "cbc_open_data_10359",
+            "time_deposit": {
+                "1m": {
+                    "fixed": 2.0,
+                    "floating": 2.05
+                },
+                "3m": {
+                    "fixed": 2.05,
+                    "floating": 2.1
+                },
+                "6m": {
+                    "fixed": 2.15,
+                    "floating": 2.2
+                },
+                "9m": {
+                    "fixed": 2.25,
+                    "floating": 2.25
+                },
+                "1y": {
+                    "fixed": 2.35,
+                    "floating": 2.35
+                },
+                "2y": {
+                    "fixed": 2.35,
+                    "floating": 2.35
+                },
+                "3y": {
+                    "fixed": 2.35,
+                    "floating": 2.35
+                }
+            },
+            "time_savings_deposit": {
+                "1y": {
+                    "fixed": 2.4,
+                    "floating": 2.425
+                },
+                "2y": {
+                    "fixed": 2.4,
+                    "floating": 2.425
+                },
+                "3y": {
+                    "fixed": 2.4,
+                    "floating": 2.425
+                }
+            }
+        },
+        {
+            "date": "2002-06",
+            "type": "monthly_history",
+            "source": "cbc_open_data_10359",
+            "time_deposit": {
+                "1m": {
+                    "fixed": 1.95,
+                    "floating": 1.95
+                },
+                "3m": {
+                    "fixed": 2.05,
+                    "floating": 2.05
+                },
+                "6m": {
+                    "fixed": 2.1,
+                    "floating": 2.1
+                },
+                "9m": {
+                    "fixed": 2.25,
+                    "floating": 2.25
+                },
+                "1y": {
+                    "fixed": 2.3,
+                    "floating": 2.3
+                },
+                "2y": {
+                    "fixed": 2.35,
+                    "floating": 2.3
+                },
+                "3y": {
+                    "fixed": 2.35,
+                    "floating": 2.3
+                }
+            },
+            "time_savings_deposit": {
+                "1y": {
+                    "fixed": 2.4,
+                    "floating": 2.4
+                },
+                "2y": {
+                    "fixed": 2.45,
+                    "floating": 2.4
+                },
+                "3y": {
+                    "fixed": 2.45,
+                    "floating": 2.4
+                }
+            }
+        },
+        {
+            "date": "2002-07",
+            "type": "monthly_history",
+            "source": "cbc_open_data_10359",
+            "time_deposit": {
+                "1m": {
+                    "fixed": 1.7,
+                    "floating": 1.7
+                },
+                "3m": {
+                    "fixed": 1.8,
+                    "floating": 1.8
+                },
+                "6m": {
+                    "fixed": 1.9,
+                    "floating": 1.9
+                },
+                "9m": {
+                    "fixed": 2.0,
+                    "floating": 2.0
+                },
+                "1y": {
+                    "fixed": 2.1,
+                    "floating": 2.1
+                },
+                "2y": {
+                    "fixed": 2.2,
+                    "floating": 2.15
+                },
+                "3y": {
+                    "fixed": 2.3,
+                    "floating": 2.15
+                }
+            },
+            "time_savings_deposit": {
+                "1y": {
+                    "fixed": 2.2,
+                    "floating": 2.15
+                },
+                "2y": {
+                    "fixed": 2.3,
+                    "floating": 2.2
+                },
+                "3y": {
+                    "fixed": 2.4,
+                    "floating": 2.2
+                }
+            }
+        },
+        {
+            "date": "2002-11",
+            "type": "monthly_history",
+            "source": "cbc_open_data_10359",
+            "time_deposit": {
+                "1m": {
+                    "fixed": 1.45,
+                    "floating": 1.45
+                },
+                "3m": {
+                    "fixed": 1.55,
+                    "floating": 1.55
+                },
+                "6m": {
+                    "fixed": 1.65,
+                    "floating": 1.65
+                },
+                "9m": {
+                    "fixed": 1.75,
+                    "floating": 1.75
+                },
+                "1y": {
+                    "fixed": 1.85,
+                    "floating": 1.85
+                },
+                "2y": {
+                    "fixed": 1.95,
+                    "floating": 1.9
+                },
+                "3y": {
+                    "fixed": 2.05,
+                    "floating": 1.9
+                }
+            },
+            "time_savings_deposit": {
+                "1y": {
+                    "fixed": 1.9,
+                    "floating": 1.9
+                },
+                "2y": {
+                    "fixed": 2.05,
+                    "floating": 1.95
+                },
+                "3y": {
+                    "fixed": 2.15,
+                    "floating": 1.95
+                }
+            }
+        },
+        {
+            "date": "2003-01",
+            "type": "monthly_history",
+            "source": "cbc_open_data_10359",
+            "time_deposit": {
+                "1m": {
+                    "fixed": 1.15,
+                    "floating": 1.15
+                },
+                "3m": {
+                    "fixed": 1.25,
+                    "floating": 1.25
+                },
+                "6m": {
+                    "fixed": 1.35,
+                    "floating": 1.35
+                },
+                "9m": {
+                    "fixed": 1.45,
+                    "floating": 1.45
+                },
+                "1y": {
+                    "fixed": 1.55,
+                    "floating": 1.55
+                },
+                "2y": {
+                    "fixed": 1.65,
+                    "floating": 1.6
+                },
+                "3y": {
+                    "fixed": 1.75,
+                    "floating": 1.6
+                }
+            },
+            "time_savings_deposit": {
+                "1y": {
+                    "fixed": 1.6,
+                    "floating": 1.6
+                },
+                "2y": {
+                    "fixed": 1.75,
+                    "floating": 1.65
+                },
+                "3y": {
+                    "fixed": 1.85,
+                    "floating": 1.65
+                }
+            }
+        },
+        {
+            "date": "2003-05",
+            "type": "monthly_history",
+            "source": "cbc_open_data_10359",
+            "time_deposit": {
+                "1m": {
+                    "fixed": 1.15,
+                    "floating": 1.15
+                },
+                "3m": {
+                    "fixed": 1.25,
+                    "floating": 1.25
+                },
+                "6m": {
+                    "fixed": 1.35,
+                    "floating": 1.35
+                },
+                "9m": {
+                    "fixed": 1.45,
+                    "floating": 1.45
+                },
+                "1y": {
+                    "fixed": 1.525,
+                    "floating": 1.525
+                },
+                "2y": {
+                    "fixed": 1.65,
+                    "floating": 1.6
+                },
+                "3y": {
+                    "fixed": 1.75,
+                    "floating": 1.6
+                }
+            },
+            "time_savings_deposit": {
+                "1y": {
+                    "fixed": 1.55,
+                    "floating": 1.55
+                },
+                "2y": {
+                    "fixed": 1.625,
+                    "floating": 1.625
+                },
+                "3y": {
+                    "fixed": 1.85,
+                    "floating": 1.65
+                }
+            }
+        },
+        {
+            "date": "2003-07",
+            "type": "monthly_history",
+            "source": "cbc_open_data_10359",
+            "time_deposit": {
+                "1m": {
+                    "fixed": 1.025,
+                    "floating": 1.025
+                },
+                "3m": {
+                    "fixed": 1.125,
+                    "floating": 1.125
+                },
+                "6m": {
+                    "fixed": 1.225,
+                    "floating": 1.225
+                },
+                "9m": {
+                    "fixed": 1.325,
+                    "floating": 1.325
+                },
+                "1y": {
+                    "fixed": 1.4,
+                    "floating": 1.4
+                },
+                "2y": {
+                    "fixed": 1.475,
+                    "floating": 1.475
+                },
+                "3y": {
+                    "fixed": 1.5,
+                    "floating": 1.475
+                }
+            },
+            "time_savings_deposit": {
+                "1y": {
+                    "fixed": 1.425,
+                    "floating": 1.425
+                },
+                "2y": {
+                    "fixed": 1.5,
+                    "floating": 1.5
+                },
+                "3y": {
+                    "fixed": 1.6,
+                    "floating": 1.525
+                }
+            }
+        },
+        {
+            "date": "2004-10",
+            "type": "monthly_history",
+            "source": "cbc_open_data_10359",
+            "time_deposit": {
+                "1m": {
+                    "fixed": 1.155,
+                    "floating": 1.155
+                },
+                "3m": {
+                    "fixed": 1.175,
+                    "floating": 1.175
+                },
+                "6m": {
+                    "fixed": 1.275,
+                    "floating": 1.275
+                },
+                "9m": {
+                    "fixed": 1.375,
+                    "floating": 1.375
+                },
+                "1y": {
+                    "fixed": 1.525,
+                    "floating": 1.5
+                },
+                "2y": {
+                    "fixed": 1.6,
+                    "floating": 1.575
+                },
+                "3y": {
+                    "fixed": 1.625,
+                    "floating": 1.575
+                }
+            },
+            "time_savings_deposit": {
+                "1y": {
+                    "fixed": 1.55,
+                    "floating": 1.525
+                },
+                "2y": {
+                    "fixed": 1.625,
+                    "floating": 1.6
+                },
+                "3y": {
+                    "fixed": 1.7,
+                    "floating": 1.625
+                }
+            }
+        },
+        {
+            "date": "2005-01",
+            "type": "monthly_history",
+            "source": "cbc_open_data_10359",
+            "time_deposit": {
+                "1m": {
+                    "fixed": 1.22,
+                    "floating": 1.22
+                },
+                "3m": {
+                    "fixed": 1.24,
+                    "floating": 1.24
+                },
+                "6m": {
+                    "fixed": 1.34,
+                    "floating": 1.34
+                },
+                "9m": {
+                    "fixed": 1.44,
+                    "floating": 1.44
+                },
+                "1y": {
+                    "fixed": 1.59,
+                    "floating": 1.565
+                },
+                "2y": {
+                    "fixed": 1.67,
+                    "floating": 1.64
+                },
+                "3y": {
+                    "fixed": 1.7,
+                    "floating": 1.64
+                }
+            },
+            "time_savings_deposit": {
+                "1y": {
+                    "fixed": 1.62,
+                    "floating": 1.59
+                },
+                "2y": {
+                    "fixed": 1.7,
+                    "floating": 1.665
+                },
+                "3y": {
+                    "fixed": 1.77,
+                    "floating": 1.69
+                }
+            }
+        },
+        {
+            "date": "2005-03",
+            "type": "monthly_history",
+            "source": "cbc_open_data_10359",
+            "time_deposit": {
+                "1m": {
+                    "fixed": 1.29,
+                    "floating": 1.29
+                },
+                "3m": {
+                    "fixed": 1.31,
+                    "floating": 1.31
+                },
+                "6m": {
+                    "fixed": 1.44,
+                    "floating": 1.42
+                },
+                "9m": {
+                    "fixed": 1.54,
+                    "floating": 1.52
+                },
+                "1y": {
+                    "fixed": 1.69,
+                    "floating": 1.645
+                },
+                "2y": {
+                    "fixed": 1.77,
+                    "floating": 1.72
+                },
+                "3y": {
+                    "fixed": 1.8,
+                    "floating": 1.72
+                }
+            },
+            "time_savings_deposit": {
+                "1y": {
+                    "fixed": 1.72,
+                    "floating": 1.67
+                },
+                "2y": {
+                    "fixed": 1.8,
+                    "floating": 1.745
+                },
+                "3y": {
+                    "fixed": 1.85,
+                    "floating": 1.77
+                }
+            }
+        },
+        {
+            "date": "2005-07",
+            "type": "monthly_history",
+            "source": "cbc_open_data_10359",
+            "time_deposit": {
+                "1m": {
+                    "fixed": 1.36,
+                    "floating": 1.36
+                },
+                "3m": {
+                    "fixed": 1.39,
+                    "floating": 1.39
+                },
+                "6m": {
+                    "fixed": 1.53,
+                    "floating": 1.51
+                },
+                "9m": {
+                    "fixed": 1.64,
+                    "floating": 1.62
+                },
+                "1y": {
+                    "fixed": 1.79,
+                    "floating": 1.745
+                },
+                "2y": {
+                    "fixed": 1.87,
+                    "floating": 1.82
+                },
+                "3y": {
+                    "fixed": 1.9,
+                    "floating": 1.82
+                }
+            },
+            "time_savings_deposit": {
+                "1y": {
+                    "fixed": 1.82,
+                    "floating": 1.77
+                },
+                "2y": {
+                    "fixed": 1.9,
+                    "floating": 1.845
+                },
+                "3y": {
+                    "fixed": 1.95,
+                    "floating": 1.87
+                }
+            }
+        },
+        {
+            "date": "2005-09",
+            "type": "monthly_history",
+            "source": "cbc_open_data_10359",
+            "time_deposit": {
+                "1m": {
+                    "fixed": 1.43,
+                    "floating": 1.43
+                },
+                "3m": {
+                    "fixed": 1.47,
+                    "floating": 1.47
+                },
+                "6m": {
+                    "fixed": 1.62,
+                    "floating": 1.6
+                },
+                "9m": {
+                    "fixed": 1.74,
+                    "floating": 1.72
+                },
+                "1y": {
+                    "fixed": 1.89,
+                    "floating": 1.845
+                },
+                "2y": {
+                    "fixed": 1.97,
+                    "floating": 1.92
+                },
+                "3y": {
+                    "fixed": 2.0,
+                    "floating": 1.92
+                }
+            },
+            "time_savings_deposit": {
+                "1y": {
+                    "fixed": 1.92,
+                    "floating": 1.87
+                },
+                "2y": {
+                    "fixed": 2.0,
+                    "floating": 1.945
+                },
+                "3y": {
+                    "fixed": 2.05,
+                    "floating": 1.97
+                }
+            }
+        },
+        {
+            "date": "2005-12",
+            "type": "monthly_history",
+            "source": "cbc_open_data_10359",
+            "time_deposit": {
+                "1m": {
+                    "fixed": 1.5,
+                    "floating": 1.5
+                },
+                "3m": {
+                    "fixed": 1.55,
+                    "floating": 1.55
+                },
+                "6m": {
+                    "fixed": 1.71,
+                    "floating": 1.69
+                },
+                "9m": {
+                    "fixed": 1.84,
+                    "floating": 1.82
+                },
+                "1y": {
+                    "fixed": 1.99,
+                    "floating": 1.945
+                },
+                "2y": {
+                    "fixed": 2.07,
+                    "floating": 2.02
+                },
+                "3y": {
+                    "fixed": 2.1,
+                    "floating": 2.02
+                }
+            },
+            "time_savings_deposit": {
+                "1y": {
+                    "fixed": 2.02,
+                    "floating": 1.97
+                },
+                "2y": {
+                    "fixed": 2.1,
+                    "floating": 2.045
+                },
+                "3y": {
+                    "fixed": 2.15,
+                    "floating": 2.07
+                }
+            }
+        },
+        {
+            "date": "2006-04",
+            "type": "monthly_history",
+            "source": "cbc_open_data_10359",
+            "time_deposit": {
+                "1m": {
+                    "fixed": 1.57,
+                    "floating": 1.57
+                },
+                "3m": {
+                    "fixed": 1.62,
+                    "floating": 1.62
+                },
+                "6m": {
+                    "fixed": 1.78,
+                    "floating": 1.76
+                },
+                "9m": {
+                    "fixed": 1.91,
+                    "floating": 1.89
+                },
+                "1y": {
+                    "fixed": 2.06,
+                    "floating": 2.015
+                },
+                "2y": {
+                    "fixed": 2.14,
+                    "floating": 2.09
+                },
+                "3y": {
+                    "fixed": 2.17,
+                    "floating": 2.09
+                }
+            },
+            "time_savings_deposit": {
+                "1y": {
+                    "fixed": 2.09,
+                    "floating": 2.04
+                },
+                "2y": {
+                    "fixed": 2.17,
+                    "floating": 2.115
+                },
+                "3y": {
+                    "fixed": 2.22,
+                    "floating": 2.14
+                }
+            }
+        },
+        {
+            "date": "2006-07",
+            "type": "monthly_history",
+            "source": "cbc_open_data_10359",
+            "time_deposit": {
+                "1m": {
+                    "fixed": 1.64,
+                    "floating": 1.64
+                },
+                "3m": {
+                    "fixed": 1.69,
+                    "floating": 1.69
+                },
+                "6m": {
+                    "fixed": 1.85,
+                    "floating": 1.83
+                },
+                "9m": {
+                    "fixed": 1.98,
+                    "floating": 1.96
+                },
+                "1y": {
+                    "fixed": 2.13,
+                    "floating": 2.085
+                },
+                "2y": {
+                    "fixed": 2.21,
+                    "floating": 2.16
+                },
+                "3y": {
+                    "fixed": 2.24,
+                    "floating": 2.16
+                }
+            },
+            "time_savings_deposit": {
+                "1y": {
+                    "fixed": 2.16,
+                    "floating": 2.11
+                },
+                "2y": {
+                    "fixed": 2.24,
+                    "floating": 2.185
+                },
+                "3y": {
+                    "fixed": 2.29,
+                    "floating": 2.21
+                }
+            }
+        },
+        {
+            "date": "2006-10",
+            "type": "monthly_history",
+            "source": "cbc_open_data_10359",
+            "time_deposit": {
+                "1m": {
+                    "fixed": 1.71,
+                    "floating": 1.71
+                },
+                "3m": {
+                    "fixed": 1.76,
+                    "floating": 1.76
+                },
+                "6m": {
+                    "fixed": 1.92,
+                    "floating": 1.9
+                },
+                "9m": {
+                    "fixed": 2.05,
+                    "floating": 2.03
+                },
+                "1y": {
+                    "fixed": 2.2,
+                    "floating": 2.155
+                },
+                "2y": {
+                    "fixed": 2.28,
+                    "floating": 2.23
+                },
+                "3y": {
+                    "fixed": 2.31,
+                    "floating": 2.23
+                }
+            },
+            "time_savings_deposit": {
+                "1y": {
+                    "fixed": 2.23,
+                    "floating": 2.18
+                },
+                "2y": {
+                    "fixed": 2.31,
+                    "floating": 2.255
+                },
+                "3y": {
+                    "fixed": 2.36,
+                    "floating": 2.28
+                }
+            }
+        },
+        {
+            "date": "2007-01",
+            "type": "monthly_history",
+            "source": "cbc_open_data_10359",
+            "time_deposit": {
+                "1m": {
+                    "fixed": 1.74,
+                    "floating": 1.74
+                },
+                "3m": {
+                    "fixed": 1.79,
+                    "floating": 1.79
+                },
+                "6m": {
+                    "fixed": 1.95,
+                    "floating": 1.93
+                },
+                "9m": {
+                    "fixed": 2.08,
+                    "floating": 2.06
+                },
+                "1y": {
+                    "fixed": 2.23,
+                    "floating": 2.185
+                },
+                "2y": {
+                    "fixed": 2.31,
+                    "floating": 2.26
+                },
+                "3y": {
+                    "fixed": 2.34,
+                    "floating": 2.26
+                }
+            },
+            "time_savings_deposit": {
+                "1y": {
+                    "fixed": 2.26,
+                    "floating": 2.21
+                },
+                "2y": {
+                    "fixed": 2.34,
+                    "floating": 2.285
+                },
+                "3y": {
+                    "fixed": 2.39,
+                    "floating": 2.31
+                }
+            }
+        },
+        {
+            "date": "2007-04",
+            "type": "monthly_history",
+            "source": "cbc_open_data_10359",
+            "time_deposit": {
+                "1m": {
+                    "fixed": 1.77,
+                    "floating": 1.77
+                },
+                "3m": {
+                    "fixed": 1.82,
+                    "floating": 1.82
+                },
+                "6m": {
+                    "fixed": 1.98,
+                    "floating": 1.96
+                },
+                "9m": {
+                    "fixed": 2.11,
+                    "floating": 2.09
+                },
+                "1y": {
+                    "fixed": 2.26,
+                    "floating": 2.215
+                },
+                "2y": {
+                    "fixed": 2.31,
+                    "floating": 2.26
+                },
+                "3y": {
+                    "fixed": 2.34,
+                    "floating": 2.26
+                }
+            },
+            "time_savings_deposit": {
+                "1y": {
+                    "fixed": 2.29,
+                    "floating": 2.24
+                },
+                "2y": {
+                    "fixed": 2.34,
+                    "floating": 2.285
+                },
+                "3y": {
+                    "fixed": 2.39,
+                    "floating": 2.31
+                }
+            }
+        },
+        {
+            "date": "2007-06",
+            "type": "monthly_history",
+            "source": "cbc_open_data_10359",
+            "time_deposit": {
+                "1m": {
+                    "fixed": 1.97,
+                    "floating": 1.97
+                },
+                "3m": {
+                    "fixed": 2.02,
+                    "floating": 2.02
+                },
+                "6m": {
+                    "fixed": 2.18,
+                    "floating": 2.16
+                },
+                "9m": {
+                    "fixed": 2.31,
+                    "floating": 2.29
+                },
+                "1y": {
+                    "fixed": 2.46,
+                    "floating": 2.415
+                },
+                "2y": {
+                    "fixed": 2.51,
+                    "floating": 2.46
+                },
+                "3y": {
+                    "fixed": 2.54,
+                    "floating": 2.46
+                }
+            },
+            "time_savings_deposit": {
+                "1y": {
+                    "fixed": 2.49,
+                    "floating": 2.44
+                },
+                "2y": {
+                    "fixed": 2.54,
+                    "floating": 2.485
+                },
+                "3y": {
+                    "fixed": 2.59,
+                    "floating": 2.51
+                }
+            }
+        },
+        {
+            "date": "2007-09",
+            "type": "monthly_history",
+            "source": "cbc_open_data_10359",
+            "time_deposit": {
+                "1m": {
+                    "fixed": 2.03,
+                    "floating": 2.03
+                },
+                "3m": {
+                    "fixed": 2.09,
+                    "floating": 2.09
+                },
+                "6m": {
+                    "fixed": 2.26,
+                    "floating": 2.24
+                },
+                "9m": {
+                    "fixed": 2.39,
+                    "floating": 2.37
+                },
+                "1y": {
+                    "fixed": 2.53,
+                    "floating": 2.495
+                },
+                "2y": {
+                    "fixed": 2.58,
+                    "floating": 2.54
+                },
+                "3y": {
+                    "fixed": 2.61,
+                    "floating": 2.54
+                }
+            },
+            "time_savings_deposit": {
+                "1y": {
+                    "fixed": 2.56,
+                    "floating": 2.52
+                },
+                "2y": {
+                    "fixed": 2.61,
+                    "floating": 2.565
+                },
+                "3y": {
+                    "fixed": 2.66,
+                    "floating": 2.59
+                }
+            }
+        },
+        {
+            "date": "2007-12",
+            "type": "monthly_history",
+            "source": "cbc_open_data_10359",
+            "time_deposit": {
+                "1m": {
+                    "fixed": 2.09,
+                    "floating": 2.09
+                },
+                "3m": {
+                    "fixed": 2.16,
+                    "floating": 2.16
+                },
+                "6m": {
+                    "fixed": 2.34,
+                    "floating": 2.32
+                },
+                "9m": {
+                    "fixed": 2.47,
+                    "floating": 2.45
+                },
+                "1y": {
+                    "fixed": 2.61,
+                    "floating": 2.575
+                },
+                "2y": {
+                    "fixed": 2.65,
+                    "floating": 2.62
+                },
+                "3y": {
+                    "fixed": 2.68,
+                    "floating": 2.62
+                }
+            },
+            "time_savings_deposit": {
+                "1y": {
+                    "fixed": 2.64,
+                    "floating": 2.6
+                },
+                "2y": {
+                    "fixed": 2.68,
+                    "floating": 2.645
+                },
+                "3y": {
+                    "fixed": 2.73,
+                    "floating": 2.67
+                }
+            }
+        },
+        {
+            "date": "2008-04",
+            "type": "monthly_history",
+            "source": "cbc_open_data_10359",
+            "time_deposit": {
+                "1m": {
+                    "fixed": 2.13,
+                    "floating": 2.14
+                },
+                "3m": {
+                    "fixed": 2.2,
+                    "floating": 2.21
+                },
+                "6m": {
+                    "fixed": 2.38,
+                    "floating": 2.37
+                },
+                "9m": {
+                    "fixed": 2.51,
+                    "floating": 2.5
+                },
+                "1y": {
+                    "fixed": 2.65,
+                    "floating": 2.625
+                },
+                "2y": {
+                    "fixed": 2.69,
+                    "floating": 2.67
+                },
+                "3y": {
+                    "fixed": 2.72,
+                    "floating": 2.67
+                }
+            },
+            "time_savings_deposit": {
+                "1y": {
+                    "fixed": 2.68,
+                    "floating": 2.65
+                },
+                "2y": {
+                    "fixed": 2.72,
+                    "floating": 2.695
+                },
+                "3y": {
+                    "fixed": 2.77,
+                    "floating": 2.72
+                }
+            }
+        },
+        {
+            "date": "2008-07",
+            "type": "monthly_history",
+            "source": "cbc_open_data_10359",
+            "time_deposit": {
+                "1m": {
+                    "fixed": 2.19,
+                    "floating": 2.2
+                },
+                "3m": {
+                    "fixed": 2.26,
+                    "floating": 2.27
+                },
+                "6m": {
+                    "fixed": 2.44,
+                    "floating": 2.43
+                },
+                "9m": {
+                    "fixed": 2.57,
+                    "floating": 2.56
+                },
+                "1y": {
+                    "fixed": 2.71,
+                    "floating": 2.685
+                },
+                "2y": {
+                    "fixed": 2.75,
+                    "floating": 2.73
+                },
+                "3y": {
+                    "fixed": 2.78,
+                    "floating": 2.73
+                }
+            },
+            "time_savings_deposit": {
+                "1y": {
+                    "fixed": 2.74,
+                    "floating": 2.71
+                },
+                "2y": {
+                    "fixed": 2.78,
+                    "floating": 2.755
+                },
+                "3y": {
+                    "fixed": 2.83,
+                    "floating": 2.78
+                }
+            }
+        },
+        {
+            "date": "2008-10",
+            "type": "monthly_history",
+            "source": "cbc_open_data_10359",
+            "time_deposit": {
+                "1m": {
+                    "fixed": 2.025,
+                    "floating": 2.05
+                },
+                "3m": {
+                    "fixed": 2.11,
+                    "floating": 2.12
+                },
+                "6m": {
+                    "fixed": 2.29,
+                    "floating": 2.28
+                },
+                "9m": {
+                    "fixed": 2.42,
+                    "floating": 2.41
+                },
+                "1y": {
+                    "fixed": 2.55,
+                    "floating": 2.535
+                },
+                "2y": {
+                    "fixed": 2.6,
+                    "floating": 2.58
+                },
+                "3y": {
+                    "fixed": 2.63,
+                    "floating": 2.58
+                }
+            },
+            "time_savings_deposit": {
+                "1y": {
+                    "fixed": 2.575,
+                    "floating": 2.56
+                },
+                "2y": {
+                    "fixed": 2.63,
+                    "floating": 2.605
+                },
+                "3y": {
+                    "fixed": 2.67,
+                    "floating": 2.63
+                }
+            }
+        },
+        {
+            "date": "2008-11",
+            "type": "monthly_history",
+            "source": "cbc_open_data_10359",
+            "time_deposit": {
+                "1m": {
+                    "fixed": 1.655,
+                    "floating": 1.695
+                },
+                "3m": {
+                    "fixed": 1.755,
+                    "floating": 1.77
+                },
+                "6m": {
+                    "fixed": 1.925,
+                    "floating": 1.93
+                },
+                "9m": {
+                    "fixed": 2.065,
+                    "floating": 2.06
+                },
+                "1y": {
+                    "fixed": 2.17,
+                    "floating": 2.185
+                },
+                "2y": {
+                    "fixed": 2.225,
+                    "floating": 2.23
+                },
+                "3y": {
+                    "fixed": 2.25,
+                    "floating": 2.23
+                }
+            },
+            "time_savings_deposit": {
+                "1y": {
+                    "fixed": 2.195,
+                    "floating": 2.21
+                },
+                "2y": {
+                    "fixed": 2.25,
+                    "floating": 2.255
+                },
+                "3y": {
+                    "fixed": 2.29,
+                    "floating": 2.28
+                }
+            }
+        },
+        {
+            "date": "2008-12",
+            "type": "monthly_history",
+            "source": "cbc_open_data_10359",
+            "time_deposit": {
+                "1m": {
+                    "fixed": 0.905,
+                    "floating": 1.095
+                },
+                "3m": {
+                    "fixed": 1.005,
+                    "floating": 1.12
+                },
+                "6m": {
+                    "fixed": 1.175,
+                    "floating": 1.28
+                },
+                "9m": {
+                    "fixed": 1.315,
+                    "floating": 1.41
+                },
+                "1y": {
+                    "fixed": 1.42,
+                    "floating": 1.535
+                },
+                "2y": {
+                    "fixed": 1.475,
+                    "floating": 1.58
+                },
+                "3y": {
+                    "fixed": 1.5,
+                    "floating": 1.58
+                }
+            },
+            "time_savings_deposit": {
+                "1y": {
+                    "fixed": 1.445,
+                    "floating": 1.56
+                },
+                "2y": {
+                    "fixed": 1.5,
+                    "floating": 1.605
+                },
+                "3y": {
+                    "fixed": 1.54,
+                    "floating": 1.63
+                }
+            }
+        },
+        {
+            "date": "2009-01",
+            "type": "monthly_history",
+            "source": "cbc_open_data_10359",
+            "time_deposit": {
+                "1m": {
+                    "fixed": 0.405,
+                    "floating": 0.695
+                },
+                "3m": {
+                    "fixed": 0.505,
+                    "floating": 0.72
+                },
+                "6m": {
+                    "fixed": 0.675,
+                    "floating": 0.88
+                },
+                "9m": {
+                    "fixed": 0.815,
+                    "floating": 1.01
+                },
+                "1y": {
+                    "fixed": 0.92,
+                    "floating": 1.135
+                },
+                "2y": {
+                    "fixed": 0.975,
+                    "floating": 1.18
+                },
+                "3y": {
+                    "fixed": 1.0,
+                    "floating": 1.18
+                }
+            },
+            "time_savings_deposit": {
+                "1y": {
+                    "fixed": 0.945,
+                    "floating": 1.16
+                },
+                "2y": {
+                    "fixed": 1.0,
+                    "floating": 1.205
+                },
+                "3y": {
+                    "fixed": 1.04,
+                    "floating": 1.23
+                }
+            }
+        },
+        {
+            "date": "2009-02",
+            "type": "monthly_history",
+            "source": "cbc_open_data_10359",
+            "time_deposit": {
+                "1m": {
+                    "fixed": 0.305,
+                    "floating": 0.645
+                },
+                "3m": {
+                    "fixed": 0.405,
+                    "floating": 0.67
+                },
+                "6m": {
+                    "fixed": 0.575,
+                    "floating": 0.83
+                },
+                "9m": {
+                    "fixed": 0.715,
+                    "floating": 0.96
+                },
+                "1y": {
+                    "fixed": 0.77,
+                    "floating": 1.085
+                },
+                "2y": {
+                    "fixed": 0.825,
+                    "floating": 1.13
+                },
+                "3y": {
+                    "fixed": 0.85,
+                    "floating": 1.13
+                }
+            },
+            "time_savings_deposit": {
+                "1y": {
+                    "fixed": 0.795,
+                    "floating": 1.11
+                },
+                "2y": {
+                    "fixed": 0.85,
+                    "floating": 1.155
+                },
+                "3y": {
+                    "fixed": 0.89,
+                    "floating": 1.18
+                }
+            }
+        },
+        {
+            "date": "2009-10",
+            "type": "monthly_history",
+            "source": "cbc_open_data_10359",
+            "time_deposit": {
+                "1m": {
+                    "fixed": 0.435,
+                    "floating": 0.58
+                },
+                "3m": {
+                    "fixed": 0.53,
+                    "floating": 0.62
+                },
+                "6m": {
+                    "fixed": 0.705,
+                    "floating": 0.75
+                },
+                "9m": {
+                    "fixed": 0.845,
+                    "floating": 0.86
+                },
+                "1y": {
+                    "fixed": 0.9,
+                    "floating": 1.005
+                },
+                "2y": {
+                    "fixed": 0.995,
+                    "floating": 1.03
+                },
+                "3y": {
+                    "fixed": 1.02,
+                    "floating": 1.03
+                }
+            },
+            "time_savings_deposit": {
+                "1y": {
+                    "fixed": 0.935,
+                    "floating": 1.03
+                },
+                "2y": {
+                    "fixed": 1.01,
+                    "floating": 1.055
+                },
+                "3y": {
+                    "fixed": 1.06,
+                    "floating": 1.08
+                }
+            }
+        },
+        {
+            "date": "2010-06",
+            "type": "monthly_history",
+            "source": "cbc_open_data_10359",
+            "time_deposit": {
+                "1m": {
+                    "fixed": 0.56,
+                    "floating": 0.64
+                },
+                "3m": {
+                    "fixed": 0.655,
+                    "floating": 0.68
+                },
+                "6m": {
+                    "fixed": 0.82,
+                    "floating": 0.81
+                },
+                "9m": {
+                    "fixed": 0.93,
+                    "floating": 0.92
+                },
+                "1y": {
+                    "fixed": 1.025,
+                    "floating": 1.065
+                },
+                "2y": {
+                    "fixed": 1.1,
+                    "floating": 1.09
+                },
+                "3y": {
+                    "fixed": 1.1,
+                    "floating": 1.09
+                }
+            },
+            "time_savings_deposit": {
+                "1y": {
+                    "fixed": 1.06,
+                    "floating": 1.09
+                },
+                "2y": {
+                    "fixed": 1.125,
+                    "floating": 1.115
+                },
+                "3y": {
+                    "fixed": 1.15,
+                    "floating": 1.14
+                }
+            }
+        },
+        {
+            "date": "2010-10",
+            "type": "monthly_history",
+            "source": "cbc_open_data_10359",
+            "time_deposit": {
+                "1m": {
+                    "fixed": 0.66,
+                    "floating": 0.7
+                },
+                "3m": {
+                    "fixed": 0.74,
+                    "floating": 0.74
+                },
+                "6m": {
+                    "fixed": 0.9,
+                    "floating": 0.87
+                },
+                "9m": {
+                    "fixed": 1.01,
+                    "floating": 0.98
+                },
+                "1y": {
+                    "fixed": 1.13,
+                    "floating": 1.125
+                },
+                "2y": {
+                    "fixed": 1.16,
+                    "floating": 1.15
+                },
+                "3y": {
+                    "fixed": 1.17,
+                    "floating": 1.15
+                }
+            },
+            "time_savings_deposit": {
+                "1y": {
+                    "fixed": 1.15,
+                    "floating": 1.15
+                },
+                "2y": {
+                    "fixed": 1.195,
+                    "floating": 1.175
+                },
+                "3y": {
+                    "fixed": 1.22,
+                    "floating": 1.2
+                }
+            }
+        },
+        {
+            "date": "2011-01",
+            "type": "monthly_history",
+            "source": "cbc_open_data_10359",
+            "time_deposit": {
+                "1m": {
+                    "fixed": 0.75,
+                    "floating": 0.75
+                },
+                "3m": {
+                    "fixed": 0.79,
+                    "floating": 0.79
+                },
+                "6m": {
+                    "fixed": 0.96,
+                    "floating": 0.92
+                },
+                "9m": {
+                    "fixed": 1.07,
+                    "floating": 1.03
+                },
+                "1y": {
+                    "fixed": 1.185,
+                    "floating": 1.175
+                },
+                "2y": {
+                    "fixed": 1.21,
+                    "floating": 1.2
+                },
+                "3y": {
+                    "fixed": 1.22,
+                    "floating": 1.2
+                }
+            },
+            "time_savings_deposit": {
+                "1y": {
+                    "fixed": 1.215,
+                    "floating": 1.2
+                },
+                "2y": {
+                    "fixed": 1.245,
+                    "floating": 1.225
+                },
+                "3y": {
+                    "fixed": 1.27,
+                    "floating": 1.25
+                }
+            }
+        },
+        {
+            "date": "2011-04",
+            "type": "monthly_history",
+            "source": "cbc_open_data_10359",
+            "time_deposit": {
+                "1m": {
+                    "fixed": 0.82,
+                    "floating": 0.82
+                },
+                "3m": {
+                    "fixed": 0.87,
+                    "floating": 0.87
+                },
+                "6m": {
+                    "fixed": 1.01,
+                    "floating": 1.01
+                },
+                "9m": {
+                    "fixed": 1.12,
+                    "floating": 1.12
+                },
+                "1y": {
+                    "fixed": 1.265,
+                    "floating": 1.265
+                },
+                "2y": {
+                    "fixed": 1.29,
+                    "floating": 1.29
+                },
+                "3y": {
+                    "fixed": 1.29,
+                    "floating": 1.29
+                }
+            },
+            "time_savings_deposit": {
+                "1y": {
+                    "fixed": 1.3,
+                    "floating": 1.29
+                },
+                "2y": {
+                    "fixed": 1.325,
+                    "floating": 1.315
+                },
+                "3y": {
+                    "fixed": 1.35,
+                    "floating": 1.34
+                }
+            }
+        },
+        {
+            "date": "2011-07",
+            "type": "monthly_history",
+            "source": "cbc_open_data_10359",
+            "time_deposit": {
+                "1m": {
+                    "fixed": 0.88,
+                    "floating": 0.88
+                },
+                "3m": {
+                    "fixed": 0.94,
+                    "floating": 0.94
+                },
+                "6m": {
+                    "fixed": 1.09,
+                    "floating": 1.09
+                },
+                "9m": {
+                    "fixed": 1.2,
+                    "floating": 1.2
+                },
+                "1y": {
+                    "fixed": 1.345,
+                    "floating": 1.345
+                },
+                "2y": {
+                    "fixed": 1.37,
+                    "floating": 1.37
+                },
+                "3y": {
+                    "fixed": 1.37,
+                    "floating": 1.37
+                }
+            },
+            "time_savings_deposit": {
+                "1y": {
+                    "fixed": 1.37,
+                    "floating": 1.37
+                },
+                "2y": {
+                    "fixed": 1.395,
+                    "floating": 1.395
+                },
+                "3y": {
+                    "fixed": 1.42,
+                    "floating": 1.42
+                }
+            }
+        },
+        {
+            "date": "2015-09",
+            "type": "monthly_history",
+            "source": "cbc_open_data_10359",
+            "time_deposit": {
+                "1m": {
+                    "fixed": 0.81,
+                    "floating": 0.81
+                },
+                "3m": {
+                    "fixed": 0.87,
+                    "floating": 0.87
+                },
+                "6m": {
+                    "fixed": 1.02,
+                    "floating": 1.02
+                },
+                "9m": {
+                    "fixed": 1.13,
+                    "floating": 1.13
+                },
+                "1y": {
+                    "fixed": 1.275,
+                    "floating": 1.275
+                },
+                "2y": {
+                    "fixed": 1.3,
+                    "floating": 1.3
+                },
+                "3y": {
+                    "fixed": 1.3,
+                    "floating": 1.3
+                }
+            },
+            "time_savings_deposit": {
+                "1y": {
+                    "fixed": 1.3,
+                    "floating": 1.3
+                },
+                "2y": {
+                    "fixed": 1.325,
+                    "floating": 1.325
+                },
+                "3y": {
+                    "fixed": 1.35,
+                    "floating": 1.35
+                }
+            }
+        },
+        {
+            "date": "2015-12",
+            "type": "monthly_history",
+            "source": "cbc_open_data_10359",
+            "time_deposit": {
+                "1m": {
+                    "fixed": 0.74,
+                    "floating": 0.74
+                },
+                "3m": {
+                    "fixed": 0.8,
+                    "floating": 0.8
+                },
+                "6m": {
+                    "fixed": 0.95,
+                    "floating": 0.95
+                },
+                "9m": {
+                    "fixed": 1.06,
+                    "floating": 1.06
+                },
+                "1y": {
+                    "fixed": 1.205,
+                    "floating": 1.205
+                },
+                "2y": {
+                    "fixed": 1.23,
+                    "floating": 1.23
+                },
+                "3y": {
+                    "fixed": 1.23,
+                    "floating": 1.23
+                }
+            },
+            "time_savings_deposit": {
+                "1y": {
+                    "fixed": 1.23,
+                    "floating": 1.23
+                },
+                "2y": {
+                    "fixed": 1.255,
+                    "floating": 1.255
+                },
+                "3y": {
+                    "fixed": 1.28,
+                    "floating": 1.28
+                }
+            }
+        },
+        {
+            "date": "2016-03",
+            "type": "monthly_history",
+            "source": "cbc_open_data_10359",
+            "time_deposit": {
+                "1m": {
+                    "fixed": 0.67,
+                    "floating": 0.67
+                },
+                "3m": {
+                    "fixed": 0.73,
+                    "floating": 0.73
+                },
+                "6m": {
+                    "fixed": 0.86,
+                    "floating": 0.88
+                },
+                "9m": {
+                    "fixed": 0.97,
+                    "floating": 0.99
+                },
+                "1y": {
+                    "fixed": 1.125,
+                    "floating": 1.135
+                },
+                "2y": {
+                    "fixed": 1.15,
+                    "floating": 1.16
+                },
+                "3y": {
+                    "fixed": 1.15,
+                    "floating": 1.16
+                }
+            },
+            "time_savings_deposit": {
+                "1y": {
+                    "fixed": 1.16,
+                    "floating": 1.16
+                },
+                "2y": {
+                    "fixed": 1.175,
+                    "floating": 1.185
+                },
+                "3y": {
+                    "fixed": 1.2,
+                    "floating": 1.21
+                }
+            }
+        },
+        {
+            "date": "2016-07",
+            "type": "monthly_history",
+            "source": "cbc_open_data_10359",
+            "time_deposit": {
+                "1m": {
+                    "fixed": 0.6,
+                    "floating": 0.6
+                },
+                "3m": {
+                    "fixed": 0.66,
+                    "floating": 0.66
+                },
+                "6m": {
+                    "fixed": 0.77,
+                    "floating": 0.81
+                },
+                "9m": {
+                    "fixed": 0.88,
+                    "floating": 0.92
+                },
+                "1y": {
+                    "fixed": 1.045,
+                    "floating": 1.065
+                },
+                "2y": {
+                    "fixed": 1.07,
+                    "floating": 1.09
+                },
+                "3y": {
+                    "fixed": 1.07,
+                    "floating": 1.09
+                }
+            },
+            "time_savings_deposit": {
+                "1y": {
+                    "fixed": 1.09,
+                    "floating": 1.09
+                },
+                "2y": {
+                    "fixed": 1.095,
+                    "floating": 1.115
+                },
+                "3y": {
+                    "fixed": 1.095,
+                    "floating": 1.14
+                }
+            }
+        },
+        {
+            "date": "2020-03",
+            "type": "monthly_history",
+            "source": "cbc_open_data_10359",
+            "time_deposit": {
+                "1m": {
+                    "fixed": 0.35,
+                    "floating": 0.35
+                },
+                "3m": {
+                    "fixed": 0.41,
+                    "floating": 0.41
+                },
+                "6m": {
+                    "fixed": 0.52,
+                    "floating": 0.56
+                },
+                "9m": {
+                    "fixed": 0.63,
+                    "floating": 0.67
+                },
+                "1y": {
+                    "fixed": 0.795,
+                    "floating": 0.815
+                },
+                "2y": {
+                    "fixed": 0.82,
+                    "floating": 0.84
+                },
+                "3y": {
+                    "fixed": 0.82,
+                    "floating": 0.84
+                }
+            },
+            "time_savings_deposit": {
+                "1y": {
+                    "fixed": 0.84,
+                    "floating": 0.84
+                },
+                "2y": {
+                    "fixed": 0.845,
+                    "floating": 0.92
+                },
+                "3y": {
+                    "fixed": 0.845,
+                    "floating": 0.92
+                }
+            }
+        },
+        {
+            "date": "2022-03",
+            "type": "monthly_history",
+            "source": "cbc_open_data_10359",
+            "time_deposit": {
+                "1m": {
+                    "fixed": 0.6,
+                    "floating": 0.6
+                },
+                "3m": {
+                    "fixed": 0.66,
+                    "floating": 0.66
+                },
+                "6m": {
+                    "fixed": 0.77,
+                    "floating": 0.81
+                },
+                "9m": {
+                    "fixed": 0.88,
+                    "floating": 0.92
+                },
+                "1y": {
+                    "fixed": 1.045,
+                    "floating": 1.065
+                },
+                "2y": {
+                    "fixed": 1.07,
+                    "floating": 1.09
+                },
+                "3y": {
+                    "fixed": 1.07,
+                    "floating": 1.09
+                }
+            },
+            "time_savings_deposit": {
+                "1y": {
+                    "fixed": 1.09,
+                    "floating": 1.09
+                },
+                "2y": {
+                    "fixed": 1.095,
+                    "floating": 1.17
+                },
+                "3y": {
+                    "fixed": 1.095,
+                    "floating": 1.27
+                }
+            }
+        },
+        {
+            "date": "2022-06",
+            "type": "monthly_history",
+            "source": "cbc_open_data_10359",
+            "time_deposit": {
+                "1m": {
+                    "fixed": 0.725,
+                    "floating": 0.725
+                },
+                "3m": {
+                    "fixed": 0.785,
+                    "floating": 0.785
+                },
+                "6m": {
+                    "fixed": 0.935,
+                    "floating": 0.935
+                },
+                "9m": {
+                    "fixed": 1.045,
+                    "floating": 1.045
+                },
+                "1y": {
+                    "fixed": 1.2,
+                    "floating": 1.19
+                },
+                "2y": {
+                    "fixed": 1.225,
+                    "floating": 1.215
+                },
+                "3y": {
+                    "fixed": 1.225,
+                    "floating": 1.215
+                }
+            },
+            "time_savings_deposit": {
+                "1y": {
+                    "fixed": 1.235,
+                    "floating": 1.215
+                },
+                "2y": {
+                    "fixed": 1.26,
+                    "floating": 1.295
+                },
+                "3y": {
+                    "fixed": 1.27,
+                    "floating": 1.395
+                }
+            }
+        },
+        {
+            "date": "2022-09",
+            "type": "monthly_history",
+            "source": "cbc_open_data_10359",
+            "time_deposit": {
+                "1m": {
+                    "fixed": 0.85,
+                    "floating": 0.85
+                },
+                "3m": {
+                    "fixed": 0.91,
+                    "floating": 0.91
+                },
+                "6m": {
+                    "fixed": 1.06,
+                    "floating": 1.06
+                },
+                "9m": {
+                    "fixed": 1.17,
+                    "floating": 1.17
+                },
+                "1y": {
+                    "fixed": 1.325,
+                    "floating": 1.315
+                },
+                "2y": {
+                    "fixed": 1.35,
+                    "floating": 1.34
+                },
+                "3y": {
+                    "fixed": 1.35,
+                    "floating": 1.34
+                }
+            },
+            "time_savings_deposit": {
+                "1y": {
+                    "fixed": 1.385,
+                    "floating": 1.345
+                },
+                "2y": {
+                    "fixed": 1.385,
+                    "floating": 1.52
+                },
+                "3y": {
+                    "fixed": 1.395,
+                    "floating": 1.52
+                }
+            }
+        },
+        {
+            "date": "2022-12",
+            "type": "monthly_history",
+            "source": "cbc_open_data_10359",
+            "time_deposit": {
+                "1m": {
+                    "fixed": 0.975,
+                    "floating": 0.975
+                },
+                "3m": {
+                    "fixed": 1.035,
+                    "floating": 1.035
+                },
+                "6m": {
+                    "fixed": 1.185,
+                    "floating": 1.185
+                },
+                "9m": {
+                    "fixed": 1.295,
+                    "floating": 1.295
+                },
+                "1y": {
+                    "fixed": 1.45,
+                    "floating": 1.44
+                },
+                "2y": {
+                    "fixed": 1.455,
+                    "floating": 1.46
+                },
+                "3y": {
+                    "fixed": 1.46,
+                    "floating": 1.465
+                }
+            },
+            "time_savings_deposit": {
+                "1y": {
+                    "fixed": 1.51,
+                    "floating": 1.47
+                },
+                "2y": {
+                    "fixed": 1.51,
+                    "floating": 1.57
+                },
+                "3y": {
+                    "fixed": 1.52,
+                    "floating": 1.645
+                }
+            }
+        },
+        {
+            "date": "2023-03",
+            "type": "monthly_history",
+            "source": "cbc_open_data_10359",
+            "time_deposit": {
+                "1m": {
+                    "fixed": 1.1,
+                    "floating": 1.1
+                },
+                "3m": {
+                    "fixed": 1.16,
+                    "floating": 1.16
+                },
+                "6m": {
+                    "fixed": 1.31,
+                    "floating": 1.31
+                },
+                "9m": {
+                    "fixed": 1.42,
+                    "floating": 1.42
+                },
+                "1y": {
+                    "fixed": 1.575,
+                    "floating": 1.565
+                },
+                "2y": {
+                    "fixed": 1.575,
+                    "floating": 1.58
+                },
+                "3y": {
+                    "fixed": 1.58,
+                    "floating": 1.585
+                }
+            },
+            "time_savings_deposit": {
+                "1y": {
+                    "fixed": 1.635,
+                    "floating": 1.595
+                },
+                "2y": {
+                    "fixed": 1.635,
+                    "floating": 1.64
+                },
+                "3y": {
+                    "fixed": 1.635,
+                    "floating": 1.77
+                }
+            }
+        },
+        {
+            "date": "2024-03",
+            "type": "monthly_history",
+            "source": "cbc_open_data_10359",
+            "time_deposit": {
+                "1m": {
+                    "fixed": 1.225,
+                    "floating": 1.225
+                },
+                "3m": {
+                    "fixed": 1.285,
+                    "floating": 1.285
+                },
+                "6m": {
+                    "fixed": 1.435,
+                    "floating": 1.435
+                },
+                "9m": {
+                    "fixed": 1.545,
+                    "floating": 1.545
+                },
+                "1y": {
+                    "fixed": 1.7,
+                    "floating": 1.69
+                },
+                "2y": {
+                    "fixed": 1.7,
+                    "floating": 1.7
+                },
+                "3y": {
+                    "fixed": 1.705,
+                    "floating": 1.705
+                }
+            },
+            "time_savings_deposit": {
+                "1y": {
+                    "fixed": 1.76,
+                    "floating": 1.72
+                },
+                "2y": {
+                    "fixed": 1.76,
+                    "floating": 1.76
+                },
+                "3y": {
+                    "fixed": 1.76,
+                    "floating": 1.895
+                }
+            }
+        },
+        {
+            "date": "2026-12-21",
+            "effective_at": "2026-12-21",
+            "checked_at": "2026-12-25 23:56:09",
+            "type": "official_current",
+            "source": "cbc_board_rate",
+            "time_deposit": {
+                "1m": {
+                    "fixed": 1.35,
+                    "floating": 1.35
+                },
+                "3m": {
+                    "fixed": 1.41,
+                    "floating": 1.41
+                },
+                "6m": {
+                    "fixed": 1.56,
+                    "floating": 1.56
+                },
+                "9m": {
+                    "fixed": 1.67,
+                    "floating": 1.67
+                },
+                "1y": {
+                    "fixed": 1.825,
+                    "floating": 1.815
+                },
+                "2y": {
+                    "fixed": 1.825,
+                    "floating": 1.825
+                },
+                "3y": {
+                    "fixed": 1.83,
+                    "floating": 1.83
+                }
+            },
+            "time_savings_deposit": {
+                "1y": {
+                    "fixed": 1.885,
+                    "floating": 1.845
+                },
+                "2y": {
+                    "fixed": 1.885,
+                    "floating": 1.885
+                },
+                "3y": {
+                    "fixed": 1.885,
+                    "floating": 2.02
+                }
+            }
+        }
+    ]
+}

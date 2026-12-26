@@ -1,0 +1,3 @@
+# LINE Token 等機密設定，勿上傳公開 repo
+config.php
+line-db.json
