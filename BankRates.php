@@ -69,8 +69,11 @@ const BANKS = [
         'name' => '臺灣銀行',
         'cbc_names' => ['臺灣銀行', '台灣銀行'],
         'json_file' => 'Taiwan.json',
-        'url' => TAIWANBANK_URL,
-        'source' => 'taiwanbank_official',
+        // 臺銀官網有機器人驗證（Challenge Validation），程式抓不到，
+        // 改用央行牌告利率開放資料（與華南/土地/彰化/合庫相同來源）
+        'url' => CBC_BOARD_CSV,
+        'source' => 'cbc_board_rate',
+        'cbc_code' => '0040000',
     ],
     'huanan' => [
         'name' => '華南商業銀行',
